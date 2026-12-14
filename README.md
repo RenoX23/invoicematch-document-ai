@@ -1,8 +1,28 @@
-# InvoiceMatch
+<p align="center">
+  <img src="docs/invoicematch-mark.svg" alt="" width="112" height="112">
+</p>
 
-InvoiceMatch helps accounts payable reviewers check an invoice against a purchase order. It shows what was ordered, what was billed, and the PDF excerpts behind flagged values. Reviewers can record an **Accept**, **Reject**, or **Hold** decision with a note.
+<h1 align="center">InvoiceMatch</h1>
 
-**[Try the live demo ↗](https://invoicematch-inky.vercel.app/)** · [Release v0.1.0](https://github.com/RenoX23/invoicematch-document-ai/tree/v0.1.0) · [CI for the deployed revision](https://github.com/RenoX23/invoicematch-document-ai/actions/runs/45644562627)
+<p align="center"><strong>Check invoices against purchase orders</strong></p>
+
+<p align="center">
+  See what was ordered and billed, open the PDF excerpt behind a flagged value, and save an Accept, Reject, or Hold decision with a note.
+</p>
+
+<p align="center">
+  <a href="https://invoicematch-inky.vercel.app/"><strong>Try the live demo ↗</strong></a>
+  · <a href="https://github.com/RenoX23/invoicematch-document-ai/tree/v0.1.0">Release v0.1.0</a>
+  · <a href="https://github.com/RenoX23/invoicematch-document-ai/actions/runs/45644562627">Release checks</a>
+</p>
+
+<p align="center">
+  <a href="#run-the-local-reviewer"><img src="https://img.shields.io/badge/Python-3.11%2B-17563d?style=flat" alt="Python 3.11 or newer"></a>
+  <a href="#how-it-works"><img src="https://img.shields.io/badge/API-FastAPI-17563d?style=flat" alt="FastAPI"></a>
+  <a href="https://github.com/RenoX23/invoicematch-document-ai/actions/workflows/ci.yml"><img src="https://github.com/RenoX23/invoicematch-document-ai/actions/workflows/ci.yml/badge.svg?branch=main" alt="GitHub Actions CI status"></a>
+</p>
+
+---
 
 ![InvoiceMatch review showing a ₹100.00 expected unit price, a ₹120.00 billed price, the source excerpt, and a saved Hold decision](docs/screenshots/price-mismatch.png)
 
